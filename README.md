@@ -186,4 +186,3 @@ Cybersecurity | Ethical Hacking & Penetration Testing | SIU Security Lab
 
 ---
 
-Replace `YOURPROFILE` and `YOURUSERNAME` with your actual LinkedIn and GitHub handles before pushing. That is the only edit needed.
