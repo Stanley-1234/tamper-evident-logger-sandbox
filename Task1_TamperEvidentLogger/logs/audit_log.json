@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "created_at": "2026-04-18T12:50:18.349616+00:00",
+    "description": "Tamper-Evident Audit Log — SHA-256 Hash Chain",
+    "version": "1.0"
+  },
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-04-18T12:51:59.569604+00:00",
+      "event_type": "SYSTEM_START",
+      "description": "Security logging system initialized",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "eec8b1e9138bdbb6e46147c94b3045b43c6c86d576405a7252f5a2b37460638e"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-04-18T12:52:53.177245+00:00",
+      "event_type": "LOGIN_ATTEMPT",
+      "description": "User admin logged in from 192.168.1.101",
+      "prev_hash": "eec8b1e9138bdbb6e46147c94b3045b43c6c86d576405a7252f5a2b37460638e",
+      "entry_hash": "151099cb47cc4b4410b96570e63efc9f1060537d4f2f6745c808f2c0945d9021"
+    },
+    {
+      "entry_id": 3,
+      "timestamp": "2026-04-18T12:53:28.413985+00:00",
+      "event_type": "FILE_ACCESS",
+      "description": "Admin accessed/etc/shadow",
+      "prev_hash": "151099cb47cc4b4410b96570e63efc9f1060537d4f2f6745c808f2c0945d9021",
+      "entry_hash": "ec54e1bbdb0597470ddebdd1469e2cde72a8bf46852c4f9e34d6b037c9fd158e"
+    },
+    {
+      "entry_id": 4,
+      "timestamp": "2026-04-18T12:54:09.703798+00:00",
+      "event_type": "PERMISSION_CHANGE",
+      "description": "Root access granted to user deploy",
+      "prev_hash": "ec54e1bbdb0597470ddebdd1469e2cde72a8bf46852c4f9e34d6b037c9fd158e",
+      "entry_hash": "b27d4da50183c4f59c0bd31bf814214cf2e72e82bdf7975574bf6ec3f014ace0"
+    },
+    {
+      "entry_id": 5,
+      "timestamp": "2026-04-18T12:54:39.323332+00:00",
+      "event_type": "LOGOUT",
+      "description": "User admin logged out successfully",
+      "prev_hash": "b27d4da50183c4f59c0bd31bf814214cf2e72e82bdf7975574bf6ec3f014ace0",
+      "entry_hash": "9348bde55daf694d8d6ee76dba5921c00432b1a03f19abc08b7387f013eb0938"
+    }
+  ]
+}

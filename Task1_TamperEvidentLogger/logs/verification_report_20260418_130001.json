@@ -1,0 +1,12 @@
+{
+  "status": "TAMPERED",
+  "total_entries": 5,
+  "issues_found": 1,
+  "issues": [
+    {
+      "entry_id": 2,
+      "tamper_type": "HASH_MISMATCH",
+      "detail": "Hash mismatch at entry #2. Stored:     151099cb47cc4b4410b9... Recomputed: 50e0ea47fa3db91118e7... One or more fields were modified after this entry was written."
+    }
+  ]
+}

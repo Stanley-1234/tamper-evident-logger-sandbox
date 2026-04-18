@@ -1,0 +1,22 @@
+{
+  "status": "TAMPERED",
+  "total_entries": 4,
+  "issues_found": 3,
+  "issues": [
+    {
+      "entry_id": 4,
+      "tamper_type": "CHAIN_BREAK",
+      "detail": "Chain break between entries #2 and #4. entry['prev_hash'] does not match predecessor['entry_hash']. Entries may have been reordered, inserted, or spliced."
+    },
+    {
+      "entry_id": 4,
+      "tamper_type": "ID_GAP",
+      "detail": "ID sequence gap at position 3. Expected entry_id=3, found entry_id=4. One or more entries appear to have been deleted."
+    },
+    {
+      "entry_id": 5,
+      "tamper_type": "ID_GAP",
+      "detail": "ID sequence gap at position 4. Expected entry_id=4, found entry_id=5. One or more entries appear to have been deleted."
+    }
+  ]
+}

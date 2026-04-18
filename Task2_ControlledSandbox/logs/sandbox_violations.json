@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "created_at": "2026-04-18T13:08:59.101713+00:00",
+    "description": "Tamper-Evident Audit Log — SHA-256 Hash Chain",
+    "version": "1.0"
+  },
+  "entries": [
+    {
+      "entry_id": 1,
+      "timestamp": "2026-04-18T13:10:36.793172+00:00",
+      "event_type": "SANDBOX_EXEC_SUCCESS",
+      "description": "[EXECUTOR] [SUCCESS] Elapsed: 99.1ms | Code: 'def fibonacci(n): |     a, b = 0, 1 |     for _ in range(n): |         a, b = b,...' | Output: '55'",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "d99e332a4a80ccae5805593bd6e3a2f49333f51692ff179814e8071f9a4d6010"
+    },
+    {
+      "entry_id": 2,
+      "timestamp": "2026-04-18T13:11:50.820186+00:00",
+      "event_type": "SANDBOX_VIOLATION_HIGH",
+      "description": "[ANALYZER] [HIGH] Categories: ['BLOCKED_BUILTIN', 'BLOCKED_PATTERN', 'BLOCKED_IMPORT', 'BLOCKED_AST_NODE'] | Code: 'import os | os.system('dir')' | Detail: [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'import '; [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'os.system'; [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'system('",
+      "prev_hash": "d99e332a4a80ccae5805593bd6e3a2f49333f51692ff179814e8071f9a4d6010",
+      "entry_hash": "61d84de1e4500114b9439fd1a3844ff1c56b200f34c6074148f291ee1378a202"
+    },
+    {
+      "entry_id": 3,
+      "timestamp": "2026-04-18T13:13:06.261494+00:00",
+      "event_type": "SANDBOX_VIOLATION_HIGH",
+      "description": "[ANALYZER] [HIGH] Categories: ['BLOCKED_BUILTIN', 'BLOCKED_PATTERN'] | Code: 'open(\"passwords.txt\", \"r\")' | Detail: [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'open('; [HIGH] BLOCKED_BUILTIN (line 1): Call to forbidden built-in: 'open()'",
+      "prev_hash": "61d84de1e4500114b9439fd1a3844ff1c56b200f34c6074148f291ee1378a202",
+      "entry_hash": "967b521516dc2b22dfac3745e7cc68c10c014037d25d3d6d8d5500014ac2156d"
+    },
+    {
+      "entry_id": 4,
+      "timestamp": "2026-04-18T13:14:11.224483+00:00",
+      "event_type": "SANDBOX_VIOLATION_HIGH",
+      "description": "[ANALYZER] [HIGH] Categories: ['BLOCKED_BUILTIN', 'BLOCKED_PATTERN'] | Code: 'eval(\"__import__('os').system('dir')\")' | Detail: [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: '__import__'; [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'eval('; [HIGH] BLOCKED_PATTERN: Forbidden pattern detected: 'system('",
+      "prev_hash": "967b521516dc2b22dfac3745e7cc68c10c014037d25d3d6d8d5500014ac2156d",
+      "entry_hash": "0d10e763d908b47a958f1e3e48ee73cf1cc7daeddaca60c32cf94050dd98cc64"
+    },
+    {
+      "entry_id": 5,
+      "timestamp": "2026-04-18T13:15:34.298862+00:00",
+      "event_type": "SANDBOX_VIOLATION_MEDIUM",
+      "description": "[EXECUTOR] [MEDIUM] Categories: ['Execution timed out after 5 second(s). Infinite loop or excessive computation detected. Process was forcibly terminated.'] | Code: 'while True: |     pass' | Detail: Execution timed out after 5 second(s). Infinite loop or excessive computation detected. Process was forcibly terminated.",
+      "prev_hash": "0d10e763d908b47a958f1e3e48ee73cf1cc7daeddaca60c32cf94050dd98cc64",
+      "entry_hash": "7892d82d0d85b95b901ddbf568fc6148c51783ac3200e8c6795c57cff68c451a"
+    }
+  ]
+}
